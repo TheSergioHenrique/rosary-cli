@@ -1,0 +1,11 @@
+[package]
+name = "rosary_cli"
+version = "0.1.0"
+edition = "2024"
+authors = ["TheSergioHenrique"]
+description = "A simple command-line interface (CLI) application for the Rosary, built with Rust."
+repository = "https://github.com/TheSergioHenrique/rosary-cli"
+license = "MIT"
+
+[dependencies]
+terminal_size = "0.3.0"
